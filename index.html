@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="crud">
+      <div class="head">
+        <h2>crud</h2>
+        <p>product mangement system</p>
+      </div>
+
+      <div class="input">
+        <input type="text" id="title" placeholder="title" />
+
+        <div class="price">
+          <input onkeyup="getTotal()" type="number" id="price" placeholder="price" />
+          <input onkeyup="getTotal()" type="number" id="taxes" placeholder="taxes" />
+          <input onkeyup="getTotal()" type="number" id="ads" placeholder="ads" />
+          <input onkeyup="getTotal()" type="number" id="discount" placeholder="discount" />
+          <small id="total">6907</small>
+        </div>
+        <input type="number" id="cout" placeholder="cout" />
+        <input type="text" id="categoryt" placeholder="categoryt" />
+        <button id="submit">Create</button>
+      </div>
+
+      <div class="outputs">
+        <div class="searchblock">       
+          <input onkeyup="searchData(this.value)" id="search" type="text" placeholder="search" />
+
+          <div class="btnsearch">
+            <button onclick="getSearchMood(this.id)" id="searchtitle">search by title</button>
+            <button onclick="getSearchMood(this.id)" id="searchcategory">search by category</button>
+          </div>
+        </div>
+
+        <div id="deleteAll"></div>
+        <table>
+            <tr>
+          <th>id</th>
+          <th>title</th>
+          <th>price</th>
+          <th>taxes</th>
+          <th>ads</th>
+          <th>discounr</th>
+          <th>total</th>
+          <th>category</th>
+          <th>update</th>
+          <th>delete</th>
+          </th>
+
+          <tbody id="tbody">
+          
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
