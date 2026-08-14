@@ -41,8 +41,8 @@ submit.onclick = function () {
     ads: ads.value,
     discount: discount.value,
     total: total.innerHTML,
-    cout: cout.value,
     categoryt: categoryt.value.toLowerCase(),
+    cout: cout.value,
   };
 
   if(title.value !='' && price.value !='' && categoryt.value!=''
@@ -62,7 +62,14 @@ submit.onclick = function () {
     submit.innerHTML = "create";
     cout.style.display = "block";
   }
-  clearData();
+  title.value = "";
+  price.value = "";
+  taxes.value = "";
+  ads.value = "";
+  discount.value = "";
+  total.innerHTML = "";
+  cout.value = "";
+  categoryt.value = "";
   }
  
 
@@ -152,6 +159,7 @@ function updateData(i) {
     top: 0,
     behavior: "smooth",
   });
+  
 }
 
 //_______search_____
